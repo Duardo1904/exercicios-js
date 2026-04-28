@@ -6,12 +6,12 @@
 // Não mexa no arquivo index.test.js.
 
 // 1. Importe as funções nomeadas de './utils/matematica.js'
+import { somar, subtrair, multiplicar, dividir } from './utils/matematica.js'
 
-// escreva o import aqui
 
 // 2. Importe a função default de './utils/texto.js'
 
-// escreva o import aqui
+import formatarNome from './utils/texto.js'
 
 // 3. Re-exporte tudo para os testes conseguirem acessar
 //    NÃO MEXA nesta linha — ela depende dos seus imports acima
